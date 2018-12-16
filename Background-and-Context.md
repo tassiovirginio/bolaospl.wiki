@@ -6,6 +6,8 @@ Considering that there may be several variations between systems for bolones, th
 
 For a better visualization of the common and distinct features, the Feature Model was constructed according to Figure 1:
 
+<img src="https://github.com/tassiovirginio/bolaospl/blob/master/images/Feature%20Model.PNG" width="100"/>
+
 
 
 
