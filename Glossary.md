@@ -1,10 +1,10 @@
-**Bolão**: É uma competição para ver quem é o melhor palpiteiro sobre placares e resultados de algum jogo ou competição.
+**Bolão**: It is a competition to see who is the best guess about scorecards and results of some game or competition.
 
 
-**Users**: São usuários do sistema que podem ser: Dono do Bolão, que é o usuário que cria e escolhe as configurações do bolão dentro do sistema, também pode ser um palpiteiro.  E o Palpiteiro, que é usuário que utiliza o sistema para dar palpites sobre o resultado de jogos das competições do Bolão que ele participa.
+**Users**: These are system users that can be: **Owner of Bolão**, which is the user who creates and chooses the settings of the ball within the system, can also be a guess.  And the **Palpiteiro**, that is user that uses the system to give guesses about the result of games of the competitions of Bolão that he participates.
 
 
-**Integrantes**:Conjunto formado de palpiteiros que estão disputando o Bolão.
+**Members**: A set of players who are competing for Bolão.
 
 
 **Aposta**: Um placar e/ou resultado de algum jogo que o palpiteiro informa antes de fechar as apostas.
