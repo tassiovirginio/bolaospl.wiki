@@ -12,6 +12,52 @@ This section describes the features of the SISBOLAO Project, its type (Mandatory
 
 
 
+### **Feature**: Championships
+
+**Type**: 
+
+**Description**: 
+
+**Related Classes**:
+
+**Related Pages**:
+
+
+
+### **Feature**: Sweepstakes
+
+**Type**: 
+
+**Description**: 
+
+**Related Classes**:
+
+**Related Pages**:
+
+
+
+### **Feature**: Ranking
+
+**Type**: 
+
+**Description**: 
+
+**Related Classes**:
+
+**Related Pages**:
+
+
+
+### **Feature**: Financial
+
+**Type**: 
+
+**Description**: 
+
+**Related Classes**:
+
+**Related Pages**:
+
 
 
 
