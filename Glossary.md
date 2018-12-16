@@ -16,15 +16,14 @@
 **Championships**: It is a competition with a succession of games, where the user can see the games separated by their respective Championships and the user Owner of Bolão you can choose the Games that will participate in your Bolão.
 
 
-**Cup**:  It is a type of Championship where the matches are divided into two phases, the first is the phase of ** GroupStage **, where in each group, the selections play each other in single shift and the two best move to the next phase. The second phase is **PhaseKills**, where single eliminatory matches are held between the group stage qualifiers until a single winner remains.
+**Cup**:  It is a type of Championship where the matches are divided into two phases, the first is the phase of **GroupStage**, where in each group, the selections play each other in single shift and the two best move to the next phase. The second phase is **PhaseKills**, where single eliminatory matches are held between the group stage qualifiers until a single winner remains.
+
+
+**RunningPoints**: It is a type of championship where matches are divided into two rounds, and the team that has the highest number of points is declared a champion.
 
 
 
-**PontosCorridos**: É um tipo de campeonato onde partidas são divididas em dois turnos, e o time que somar o maior número de pontos é declarado campeão.
-
-
-
-**Resultados**: Resultados é onde serão apresentados os resultados de cada jogo do bolão.
+**Results**: Where will be presented the results of each game of the Bolão.
 
 
 **Ranking**: Classificação ordenada de acordo com as maiores pontuações de todos os bolões cadastrados
