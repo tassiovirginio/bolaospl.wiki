@@ -1,5 +1,5 @@
 **Bolão**: É uma competição para ver quem é o melhor palpiteiro sobre placares e resultados de algum jogo ou competição.
-&nbsp;
+&nbsp;&nbsp;
 **Usuários**: São usuários do sistema que podem ser: Dono do Bolão, que é o usuário que cria e escolhe as configurações do bolão dentro do sistema, também pode ser um palpiteiro.  E o Palpiteiro, que é usuário que utiliza o sistema para dar palpites sobre o resultado de jogos das competições do Bolão que ele participa.
 &nbsp;
 **Integrantes**:Conjunto formado de palpiteiros que estão disputando o Bolão.
