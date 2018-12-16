@@ -7,10 +7,10 @@
 **Members**: A set of players who are competing for Bolão.
 
 
-**Bet**: A score and / or result of some game that the hunter informs before closing the bets.
+**Betting**: A Scoreboard and/or Winner of some game that the hunter informs before closing the bets.
 
 
-**Ganhador**: É onde mostrará quem acertou os jogos do bolão. Pode ser por Porplacar: que mostrará quem acertou o placar exato dos jogos ou PorTime: que mostrará quem acertou o time que venceria independente de ter acertado o placar.
+**Winner**: This is where it will show who hit the Bolão games. Can be **WinnerScore**, which will show who hit the exact game score, or, **TimeWinner**, that will show who hit the team that would win regardless of having hit the board.
 
 
 **Campeonatos**:É uma competição com uma sucessão de jogos, onde o usuário pode ver os jogos separados por seus respectivos Campeonatos e o usuário Dono de Bolão pode escolher os Jogos que participarão dos seu bolão.
