@@ -13,13 +13,15 @@
 **Winner**: This is where it will show who hit the Bolão games. Can be **WinnerScore**, which will show who hit the exact game score, or, **TimeWinner**, that will show who hit the team that would win regardless of having hit the board.
 
 
-**Campeonatos**:É uma competição com uma sucessão de jogos, onde o usuário pode ver os jogos separados por seus respectivos Campeonatos e o usuário Dono de Bolão pode escolher os Jogos que participarão dos seu bolão.
+**Championships**: It is a competition with a succession of games, where the user can see the games separated by their respective Championships and the user Owner of Bolão you can choose the Games that will participate in your Bolão.
+
+
+**Cup**:  It is a type of Championship where the matches are divided into two phases, the first is the phase of ** GroupStage **, where in each group, the selections play each other in single shift and the two best move to the next phase. The second phase is **PhaseKills**, where single eliminatory matches are held between the group stage qualifiers until a single winner remains.
+
 
 
 **PontosCorridos**: É um tipo de campeonato onde partidas são divididas em dois turnos, e o time que somar o maior número de pontos é declarado campeão.
 
-
-**Copa**:  É um tipo de Campeonato onde as partidas são divididas em duas fases, a primeira é a fase de Grupo: onde em cada grupo, as seleções jogam entre si em turno único e as duas melhores passam para a próxima fase. A segunda fase é  **Mata-Mata**: onde são realizados jogos únicos eliminatórios entre os classificados da fase de grupo até que reste um único Vencedor.
 
 
 **Resultados**: Resultados é onde serão apresentados os resultados de cada jogo do bolão.
