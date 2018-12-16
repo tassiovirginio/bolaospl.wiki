@@ -1,5 +1,5 @@
-A presente Seção descreve as Features existentes no Projeto SISBOLAO, seu tipo (Mandatória / Opcional / Alternativa) e suas funcionalidades:
+This section describes the features of the SISBOLAO Project, its type (Mandatory / Optional / Alternative) and its functionalities:
 
-* ### Feature: Base
+* Feature: Base
 Tipo: Mandatória
 
