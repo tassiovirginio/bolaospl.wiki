@@ -22,14 +22,13 @@
 **RunningPoints**: It is a type of championship where matches are divided into two rounds, and the team that has the highest number of points is declared a champion.
 
 
-
 **Results**: Where will be presented the results of each game of the Bolão.
 
 
-**Ranking**: Classificação ordenada de acordo com as maiores pontuações de todos os bolões cadastrados
+**Ranking**: Classification ranked according to the highest scores of all the Bolão sets registered.
 
 
-**RankingEsp**: Classificação. dentro de um Bolão, ordenada de acordo com critérios escolhidos pelo usuário Dono do Bolão.
+**SpecificRanking**: Classification within a Bolão ordered according to criteria chosen by the user Owner of the Bolão.
 
 
-**Financeiro**:É onde o palpiteiro irá fazer o “pagamento” da sua aposta se o bolão que participa tem aposta com prêmio.
+**Financial**: It is where the guesser will make the "payment" of your bet if the stake that participates has bet with prize.
