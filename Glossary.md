@@ -7,7 +7,7 @@
 **Members**: A set of players who are competing for Bolão.
 
 
-**Aposta**: Um placar e/ou resultado de algum jogo que o palpiteiro informa antes de fechar as apostas.
+**Bet**: A score and / or result of some game that the hunter informs before closing the bets.
 
 
 **Ganhador**: É onde mostrará quem acertou os jogos do bolão. Pode ser por Porplacar: que mostrará quem acertou o placar exato dos jogos ou PorTime: que mostrará quem acertou o time que venceria independente de ter acertado o placar.
