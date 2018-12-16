@@ -1,1 +1,0 @@
-A especificação de requisitos foi definida baseada na Figura 1: Feature Model do Projeto SISBOLAO, descrevendo os requisitos funcionais e os requisitos não funcionais, e as features relacionadas aos mesmos:

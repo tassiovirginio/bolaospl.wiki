@@ -1,0 +1,1 @@
+The requirements specification was defined based on Figure 1: Feature Model of the SISBOLAO Project, describing the functional requirements and non-functional requirements, and related features:
