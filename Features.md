@@ -1,8 +1,17 @@
 This section describes the features of the SISBOLAO Project, its type (Mandatory / Optional / Alternative) and its functionalities:
 
-* **Feature**: Base
+### **Feature**: Base
 
-Tipo: Mandatória
+**Type**: Mandatory
+
+**Description**: The BASE feature is responsible for managing the basic functions of the system, such as: Login; UserRegistration; RecoverPassword; Database.
+
+**Related Classes**:
+
+**Related Pages**:  
+
+
+
 
 
 
