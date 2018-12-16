@@ -1,14 +1,14 @@
-Essa WIKI descreve a documentação do Projeto SISBOLAO e tem como objetivos apresentar e auxiliar a criação de cada trecho do sistema, tratando-se de um material denso em informações sobre o software a ser produzido, tendo a capacidade de abranger todas as características importantes para o gerenciamento do projeto. 
+This WIKI describes the documentation of the SISBOLAO Project and aims to present and assist the creation of each part of the system, being a dense material in information about the software to be produced, having the capacity to cover all the important characteristics for the project management.
 
-A WIKI está organizada em seções: 
+The WIKI is organized in sections: 
 
-* Proposta Detalhada; 
-* Glossário; 
+* Background and Context; 
+* Glossary; 
 * Features;
-* Especificação de Requisitos; 
-* Histórias de usuários; 
-* Diagramas UML; 
-* Desafios e tecnologias utilizadas nesse projeto; 
-* Referências utilizadas;
-* Apêndices do Projeto.
+* Requirements Specification; 
+* User Stories; 
+* UML Diagrams; 
+* Challenges and technologies used; 
+* References used;
+* Project Appendices.
 
