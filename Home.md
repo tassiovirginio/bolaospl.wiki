@@ -8,7 +8,7 @@ The WIKI is organized in sections:
 * Requirements Specification; 
 * User Stories; 
 * UML Diagrams; 
-* Challenges and technologies used; 
+* Challenges; 
 * References used;
 * Project Appendices.
 
