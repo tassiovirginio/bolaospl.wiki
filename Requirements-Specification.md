@@ -8,8 +8,26 @@ The requirements specification was defined based on Figure 1: Feature Model of t
 
 **Non-Functional Requirements**:
 
-* **NF1.1 - User Authentication**: 
-  * **restriction**:
+* **NF1.1** User Authentication: 
+  * **Restriction**:
+  * **Category**:
+
+* **NF1.1** User Authentication: 
+  * **Restriction**:
+  * **Category**:
+
+* **NF1.1** User Authentication: 
+  * **Restriction**:
+  * **Category**:
+
+* **NF1.1** User Authentication: 
+  * **Restriction**:
+  * **Category**:
+
+* **NF1.1** User Authentication: 
+  * **Restriction**:
+  * **Category**:
+
  
 
 
