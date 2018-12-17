@@ -1,6 +1,6 @@
 This section describes the features of the SISBOLAO Project, its type (Mandatory / Optional / Alternative) and its functionalities:
 
-` ### **Feature**: Base
+### **Feature**: Base
 
 **Type**: Mandatory
 
@@ -10,7 +10,7 @@ This section describes the features of the SISBOLAO Project, its type (Mandatory
 
 **Related Pages**:  
 
-**Implementation Status**: `
+**Implementation Status**: 
 
 
 
