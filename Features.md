@@ -4,7 +4,7 @@ This section describes the features of the SISBOLAO Project, its type (Mandatory
 
 **Type**: Mandatory
 
-**Description**: The BASE feature is responsible for managing the basic functions of the system, such as: Login; UserRegistration; RecoverPassword; Database.
+**Description**: The BASE feature is responsible for managing the basic functions of the system. It has a set of child feature: Login (Mandatory), UserRegistration (Mandatory), RecoverPassword (Mandatory) and Database (Mandatory). The Database has a set of child feature: H2 (Alternative), MySql (Alternative), HSBD (Alternative).
 
 **Related Classes**:
 
@@ -17,9 +17,9 @@ This section describes the features of the SISBOLAO Project, its type (Mandatory
 
 ### **Feature**: Championships
 
-**Type**: 
+**Type**: Mandatory
 
-**Description**: 
+**Description**: The CHAMPIONSHIP feature is responsible for managing the existing championships in the system. It has a set of child feature: Cup (OR) and RunningPoints (OR). The Cup has a child feature: GroupStage (Alternative) and RunningPoints (Alternative).
 
 **Related Classes**:
 
@@ -31,9 +31,9 @@ This section describes the features of the SISBOLAO Project, its type (Mandatory
 
 ### **Feature**: Sweepstakes
 
-**Type**: 
+**Type**: Mandatory
 
-**Description**: 
+**Description**: The Sweepstakes feature is responsible for sweepstake management activities. It has a set of child feature: Betting (Mandatory), Results (Mandatory), SpecificRanking (Optional), Members (Mandatory), Awards (Optional). The Betting feature has a set of child feature: Winner (Mandatory) and Scoreboard (Mandatory). The Winner feature has a child feature: WinnerScore (Alternative) and TimeWinner (Alternative). The Awards feature has a child feature: Online (Alternative) and Offline (Alternative).
 
 **Related Classes**:
 
@@ -45,9 +45,9 @@ This section describes the features of the SISBOLAO Project, its type (Mandatory
 
 ### **Feature**: Ranking
 
-**Type**: 
+**Type**: Mandatory
 
-**Description**: 
+**Description**: The Ranking feature is responsible for managing the General Ranking of Participants of all Sweepstakes.
 
 **Related Classes**:
 
@@ -61,7 +61,7 @@ This section describes the features of the SISBOLAO Project, its type (Mandatory
 
 **Type**: 
 
-**Description**: 
+**Description**: The Financial feature is responsible for the financial management of the system. It has a child feature Contribution (Optional).
 
 **Related Classes**:
 
