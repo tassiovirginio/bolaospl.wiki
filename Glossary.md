@@ -13,7 +13,7 @@
 **Winner**: This is where it will show who hit the Sweepstakes games. Can be **WinnerScore**, which will show who hit the exact game score, or, **TimeWinner**, that will show who hit the team that would win regardless of having hit the board.
 
 
-**Championships**: It is a competition with a succession of games, where the user can see the games separated by their respective Championships and the user Owner of Sweepstakes you can choose the Games that will participate in your Bolão.
+**Championships**: It is a competition with a succession of games, where the user can see the games separated by their respective Championships and the user Owner of Sweepstakes you can choose the Games that will participate in your sweepstakes.
 
 
 **Cup**:  It is a type of Championship where the matches are divided into two phases, the first is the phase of **GroupStage**, where in each group, the selections play each other in single shift and the two best move to the next phase. The second phase is **PhaseKills**, where single eliminatory matches are held between the group stage qualifiers until a single winner remains.
