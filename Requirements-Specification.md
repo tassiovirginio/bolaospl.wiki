@@ -31,8 +31,8 @@ The requirements specification was defined based on Figure 1: Feature Model of t
 
 
 
-* **NF2.1:**  
-  * **Restriction**: 
-  * **Category**: 
+* **NF2.1:** Identification of the User group  
+  * **Restriction**: The user group must be identified by a name.
+  * **Category**: Business
 
 
