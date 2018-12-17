@@ -50,12 +50,21 @@ The requirements specification was defined based on Figure 1: Feature Model of t
   * **Category**: Business
 
 * **NF3.3:** User Identification
-* **Restriction**: Each user must be identified in a Sweepstake by their login (nickname).
+  * **Restriction**: Each user must be identified in a Sweepstake by their login (nickname).
   * **Category**: Business
 
 * **NF3.4:** Sweepstakes Closing
 * **Restriction**: The Sweepstakes user must define the date and time of the sweepstakes' registration. Then, the closing done automatically by the system based on these data.
   * **Category**: Business
+
+
+**F4 - Create Sweepstakes**: 
+
+**Related Features**: 
+
+* **NF4.1:**  
+  * **Restriction**: 
+  * **Category**: 
 
 
 
