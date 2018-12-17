@@ -10,6 +10,9 @@ This section describes the features of the SISBOLAO Project, its type (Mandatory
 
 **Related Pages**:  
 
+**Implementation Status**: 
+
+
 
 
 ### **Feature**: Championships
@@ -21,6 +24,8 @@ This section describes the features of the SISBOLAO Project, its type (Mandatory
 **Related Classes**:
 
 **Related Pages**:
+
+**Implementation Status**:
 
 
 
@@ -34,6 +39,8 @@ This section describes the features of the SISBOLAO Project, its type (Mandatory
 
 **Related Pages**:
 
+**Implementation Status**:
+
 
 
 ### **Feature**: Ranking
@@ -46,6 +53,8 @@ This section describes the features of the SISBOLAO Project, its type (Mandatory
 
 **Related Pages**:
 
+**Implementation Status**:
+
 
 
 ### **Feature**: Financial
@@ -57,6 +66,8 @@ This section describes the features of the SISBOLAO Project, its type (Mandatory
 **Related Classes**:
 
 **Related Pages**:
+
+**Implementation Status**:
 
 
 
