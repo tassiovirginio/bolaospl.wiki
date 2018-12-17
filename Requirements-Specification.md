@@ -19,9 +19,8 @@ The requirements specification was defined based on Figure 1: Feature Model of t
   * **Category**: Business
 
 * **NF1.4:** Recover Password 
-  * **Restriction**: The system should allow the user to recover their password..
+  * **Restriction**: The system should allow the user to recover their password.
   * **Category**: Safety
-
 
 
  
@@ -29,10 +28,34 @@ The requirements specification was defined based on Figure 1: Feature Model of t
 
 **Related Features**: 
 
+* **NF2.1:** Access control  
+  * **Restriction**: To create the user group, the user must be authenticated.
+  * **Category**: Safety
 
-
-* **NF2.1:** Identification of the User group  
+* **NF2.2:** Identification of the User group  
   * **Restriction**: The user group must be identified by a name.
   * **Category**: Business
+
+
+**F3 - Create Sweepstakes**: The system should allow the creation of a Create Sweepstakes, this being a set of people who bet on a result of a game.
+
+**Related Features**: Sweepstakes; Awards; Login.
+
+* **NF3.1:** Access control 
+  * **Restriction**: To create Sweepstakes, the user must be authenticated.
+  * **Category**: Safety
+
+* **NF3.2:** Have a group of users  
+  * **Restriction**: A Sweepstakes can only be created after a user group is created. A Sweepstakes must belong to a group of users.
+  * **Category**: Business
+
+* **NF3.3:** User Identification
+* **Restriction**: Each user must be identified in a Sweepstake by their login (nickname).
+  * **Category**: Business
+
+* **NF3.4:** 
+* **Restriction**: 
+  * **Category**: 
+
 
 
