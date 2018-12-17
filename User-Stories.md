@@ -7,7 +7,8 @@
         3 - Create a group;
         4 - Create a sweepstake;
             4.1 - Choose a game registered in the championship;
-       
+            4.2 - Sets the score of the sweepstake;
+            4.3 - Sets the prize of the sweepstake;
 
 
 2.  
