@@ -20,6 +20,12 @@ The requirements specification was defined based on Figure 1: Feature Model of t
   * **Restriction**: When using the system the user will be identified by his nickname.
   * **Category**: Business
 
+* **NF1.4:** Recover Password 
+  * **Restriction**: The system should allow the user to recover their password..
+  * **Category**: Safety
+
+
+
  
 **F2 - Register Sweepstakes Member Group**: The system must allow a user to create a group of members to form a Sweepstakes.
 
