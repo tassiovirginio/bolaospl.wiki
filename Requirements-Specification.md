@@ -8,25 +8,17 @@ The requirements specification was defined based on Figure 1: Feature Model of t
 
 **Non-Functional Requirements**:
 
-* **NF1.1** User Authentication: 
-  * **Restriction**:
-  * **Category**:
+* **NF1.1:** User Authentication: 
+  * **Restriction**: Authentication in the system is done by your email + password.
+  * **Category**: Safety
 
-* **NF1.1** User Authentication: 
-  * **Restriction**:
-  * **Category**:
+* **NF1.2:** Number of users: 
+  * **Restriction**: The system should allow an unlimited number of users.
+  * **Category**: Performance
 
-* **NF1.1** User Authentication: 
-  * **Restriction**:
-  * **Category**:
-
-* **NF1.1** User Authentication: 
-  * **Restriction**:
-  * **Category**:
-
-* **NF1.1** User Authentication: 
-  * **Restriction**:
-  * **Category**:
+* **NF1.3:** User Identification: 
+  * **Restriction**: When using the system the user will be identified by his nickname.
+  * **Category**: Business
 
  
 
