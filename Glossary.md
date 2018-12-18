@@ -30,7 +30,7 @@
 **SpecificRanking**: Classification within a Sweepstakes ordered according to criteria chosen by the user Owner of the Sweepstakes.
 
 
-****: the winner will be awarded the end of the game can be a prize **Online**: The award is made via the system, for example via PayPal account or it can be **Offline**: the awards are made outside the system, for example the payment by hand or on a particular winner account.
+**Awards**: the winner will be awarded the end of the game can be a prize **Online**: The award is made via the system, for example via PayPal account or it can be **Offline**: the awards are made outside the system, for example the payment by hand or on a particular winner account.
 
 
 **Financial**: It is where the guesser will make the "payment" of your bet if the stake that participates has bet with prize.
