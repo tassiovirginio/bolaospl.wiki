@@ -15,7 +15,7 @@
 **Championships**: It is a competition with a succession of games, where the user can see the games separated by their respective Championships and the user Owner of Sweepstakes you can choose the Games that will participate in your sweepstakes.
 
 
-**Cup**:  It is a type of Championship where the matches are divided into two phases, the first is the phase of **GroupStage**, where in each group, the selections play each other in single shift and the two best move to the next phase. The second phase is **PhaseKills**, where single eliminatory matches are held between the group stage qualifiers until a single winner remains.
+**Cup**:  It is a type of Championship where the matches are divided into two phases, the first is the phase of **GroupStage**, where in each group, the selections play each other in single shift and the two best move to the next phase. The second phase is **PlayOff**, where single eliminatory matches are held between the group stage qualifiers until a single winner remains.
 
 
 **RunningPoints**: It is a type of championship where matches are divided into two rounds, and the team that has the highest number of points is declared a champion.
