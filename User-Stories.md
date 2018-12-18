@@ -1,6 +1,6 @@
 **Card 1**
 
-**As a:** Owner of Sweepstake
+**As a:** Owner of Sweepstake and Sweepstake Player
 
 **I want:** self-registration
 
