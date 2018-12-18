@@ -9,6 +9,7 @@
             4.1 - Choose a game registered in the championship;
             4.2 - Sets the score of the sweepstake;
             4.3 - Sets the prize of the sweepstake;
+            4.4 - Sets opening date
 
 
 2.  
