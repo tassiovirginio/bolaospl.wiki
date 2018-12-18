@@ -31,6 +31,13 @@
 
 **So that:** Choose participating games, set bet opening and closing dates, accept requests from other participants to get into the Sweepstake
 
+**5**
+**As a:** sweepstake player
+
+**I want:** request invitation to the sweepstake
+
+**So that:**  to make bet the sweepstake player needs to participate in the bet
+
 
 
 
