@@ -80,4 +80,18 @@ The requirements specification was defined based on Figure 1: Feature Model of t
   * **Category**: Interface.
 
 
+**F6 - Register Betting**: The system must allow the user to make their betting on Sweepstakes.
 
+**Related Features**: 
+
+* **NF6.1:**  Access control
+  * **Restriction**: To register betting, the user must be authenticated.
+  * **Category**: Safety
+
+* **NF6.2:**  Betting Type
+  * **Restriction**: The user can do his Betting in two ways: by Winner and / or Scoreboard..
+  * **Category**: Business.
+
+* **NF6.3:**  Betting Closing
+  * **Restriction**: The user may not be able to Betting after Sweepstakes is closed by Owner of Sweepstakes..
+  * **Category**: Safety.
