@@ -126,3 +126,12 @@ The requirements specification was defined based on Figure 1: Feature Model of t
 * **NF9.1:**  Ranking Type
   * **Restriction**: The Ranking can be specific to Sweepstakes and / or General (a set of Sweepstakes).
   * **Category**: Business.
+
+
+**F10 - Manage Awards**: The system must manage the Sweepstakes Awards form.
+
+**Related Features**: 
+
+* **NF10.1:**  Awards Type
+  * **Restriction**: The Awards can be Online, made by a financial module manager of the Contribution by sweepstakes player in each game. Or, Offline, when the receipt of the Awards is not done via the system.
+  * **Category**: Business.
