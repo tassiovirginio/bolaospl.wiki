@@ -110,10 +110,19 @@ The requirements specification was defined based on Figure 1: Feature Model of t
   * **Category**: Implementation
 
 
-**F8 - Generate Ranking**: The system should generate the Winner Ranking.
+**F8 - Generate Sweepstakes Result**: The system must generate the Sweepstakes Result.
 
 **Related Features**: 
 
-* **NF8.1:**  Ranking Type
+* **NF8.1:**  Result Data
+  * **Restriction**: The result of the Sweepstakes will be based on the Betting made by the Sweepstakes player.
+  * **Category**: Business.
+
+
+**F9 - Generate Ranking**: The system should generate the Winner Ranking.
+
+**Related Features**: 
+
+* **NF9.1:**  Ranking Type
   * **Restriction**: The Ranking can be specific to Sweepstakes and / or General (a set of Sweepstakes).
   * **Category**: Business.
