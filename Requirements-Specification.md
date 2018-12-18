@@ -58,13 +58,13 @@ The requirements specification was defined based on Figure 1: Feature Model of t
   * **Category**: Business
 
 
-**F4 - Create Sweepstakes**: 
+**F4 - Invite Members**: The system must allow the promoter to invite other users to participate in Sweepstakes.
 
 **Related Features**: 
 
-* **NF4.1:**  
-  * **Restriction**: 
-  * **Category**: 
+* **NF4.1:**  Invitation sending
+  * **Restriction**: The invitation to participate in the promotion must be sent by e-mail.
+  * **Category**: Business.
 
 
 
