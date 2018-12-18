@@ -1,15 +1,16 @@
-1. Administrator
+**Who:** Owner of Sweepstake
+**What:** self-registration, create group, add participants, create Sweepstake, monitor betting, view and share results and rankings
    
-      **Sweepstakes Owner**
+     _ **Sweepstakes Owner**_
      
-        1 - User does your self-register;
-        2 - Sign in to the system;
-        3 - Create a group;
-        4 - Create a sweepstake;
-            4.1 - Choose a game registered in the championship;
-            4.2 - Sets the score of the sweepstake;
-            4.3 - Sets the prize of the sweepstake;
-            4.4 - Sets opening date
+        _1 - User does your self-register;_
+        _2 - Sign in to the system;_
+        _3 - Create a group;_
+        _4 - Create a sweepstake;_
+            _4.1 - Choose a game registered in the championship;_
+            _4.2 - Sets the score of the sweepstake;_
+            _4.3 - Sets the prize of the sweepstake;_
+            _4.4 - Sets opening date_
 
 
 2.  
