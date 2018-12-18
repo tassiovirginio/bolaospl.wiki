@@ -6,6 +6,12 @@
 
 **So that:** log on to the system and use its features
 
+**As a:** Owner of Sweepstake
+
+**I want:**  create group
+
+**So that:** add participants and create the sweepstake
+
 **Card 2**
 
 **Who:** sweepstake player
