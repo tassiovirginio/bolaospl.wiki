@@ -108,3 +108,12 @@ The requirements specification was defined based on Figure 1: Feature Model of t
 * **NF7.2:**  Import Data
   * **Restriction**: The system must be able to import championship data from the available databases.
   * **Category**: Implementation
+
+
+**F8 - Generate Ranking**: The system should generate the Winner Ranking.
+
+**Related Features**: 
+
+* **NF8.1:**  Ranking Type
+  * **Restriction**: The Ranking can be specific to Sweepstakes and / or General (a set of Sweepstakes).
+  * **Category**: Business.
