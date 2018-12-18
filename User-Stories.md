@@ -39,7 +39,21 @@
 
 **So that:**  to make bet the sweepstake player needs to participate in the bet
 
+**6**
 
+**As a**: sweepstake player
+
+**I want:**  place a bets
+
+**So that:** The sweepstake player needs to bet a result of game to be participating in the sweepstake
+
+**7**
+
+**As a: **sweepstake player
+
+**I want: **  follow bets
+
+**So that: The** sweepstake player follow  bets of other sweepstake player
 
 
 
