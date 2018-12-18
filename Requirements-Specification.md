@@ -95,3 +95,16 @@ The requirements specification was defined based on Figure 1: Feature Model of t
 * **NF6.3:**  Betting Closing
   * **Restriction**: The user may not be able to Betting after Sweepstakes is closed by Owner of Sweepstakes..
   * **Category**: Safety.
+
+
+**F7 - Register Championships**: The system must be a database with the Championships, so Sweepstakes are created from them.
+
+**Related Features**: 
+
+* **NF7.1:**  Access control
+  * **Restriction**: To register Championships, the user must be authenticated.
+  * **Category**: Safety
+
+* **NF7.2:**  Import Data
+  * **Restriction**: The system must be able to import championship data from the available databases.
+  * **Category**: Implementation
