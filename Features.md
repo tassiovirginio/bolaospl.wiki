@@ -59,7 +59,7 @@ This section describes the features of the SISBOLAO Project, its type (Mandatory
 
 ### **Feature**: Financial
 
-**Type**: 
+**Type**: Optional.
 
 **Description**: The Financial feature is responsible for the financial management of the system. It has a child feature Contribution (Optional).
 
