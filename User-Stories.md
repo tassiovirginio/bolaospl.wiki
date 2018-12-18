@@ -49,7 +49,7 @@
 
 **7.**
 
-**As a: **sweepstake player
+**As a:** sweepstake player
 
 **I want:**  follow bets
 
