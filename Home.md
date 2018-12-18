@@ -9,6 +9,5 @@ The WIKI is organized in sections:
 * User Stories; 
 * UML Diagrams; 
 * Challenges; 
-* References used;
-* Project Appendices.
+* References used.
 
