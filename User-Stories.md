@@ -1,4 +1,5 @@
-**Card 1**
+
+**1.**
 
 **As a:** Owner of Sweepstake and Sweepstake Player
 
@@ -6,11 +7,15 @@
 
 **So that:** log on to the system and use its features
 
+**2.**
+
 **As a:** Owner of Sweepstake
 
 **I want:**  create group
 
 **So that:** add participants and create the sweepstake
+
+**3**
 
 **As a:** Owner of Sweepstake
 
@@ -18,11 +23,13 @@
 
 **So that**: Choose participating games, set bet opening and closing dates, accept requests from other participants to get into the Sweepstake
 
-**As a: ** Owner of Sweepstake and sweepstake player
+**4**
 
-**I want: **  view and share results and rankings
+**As a:** Owner of Sweepstake and sweepstake player
 
-**So that: ** Choose participating games, set bet opening and closing dates, accept requests from other participants to get into the Sweepstake
+**I want:**  view and share results and rankings
+
+**So that:** Choose participating games, set bet opening and closing dates, accept requests from other participants to get into the Sweepstake
 
 
 
