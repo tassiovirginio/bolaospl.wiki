@@ -1,5 +1,6 @@
 **Who:** Owner of Sweepstake
-**What:** self-registration, create group, add participants, create Sweepstake, monitor betting, view and share results and rankings
+
+**What:** self-registration, crehttps://github.com/tassiovirginio/bolaospl/wiki/_newate group, add participants, create Sweepstake, monitor betting, view and share results and rankings
    
      _ **Sweepstakes Owner**_
      
