@@ -19,7 +19,7 @@ This section describes the features of the SISBOLAO Project, its type (Mandatory
 
 **Type**: Mandatory
 
-**Description**: The CHAMPIONSHIP feature is responsible for managing the existing championships in the system. It has a set of child feature: Cup (OR) and RunningPoints (OR). The Cup has a child feature: GroupStage (Alternative) and RunningPoints (Alternative).
+**Description**: The CHAMPIONSHIP feature is responsible for managing the existing championships in the system. It has a set of child feature: Cup (OR) and RunningPoints (OR). The Cup has a child feature: GroupStage (Alternative) and PlayOff (Alternative).
 
 **Related Classes**:
 
