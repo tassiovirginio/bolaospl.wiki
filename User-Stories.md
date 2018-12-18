@@ -18,12 +18,15 @@
 
 **So that**: Choose participating games, set bet opening and closing dates, accept requests from other participants to get into the Sweepstake
 
-**Card 2**
+**As a: ** Owner of Sweepstake and sweepstake player
 
-**Who:** sweepstake player
+**I want: **  view and share results and rankings
 
-**What:** self-registration,request invitation to the sweepstake,place a bets, 
-follow bets, view bet close, results and rankings.
+**So that: ** Choose participating games, set bet opening and closing dates, accept requests from other participants to get into the Sweepstake
+
+
+
+
 
 
 
