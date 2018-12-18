@@ -51,9 +51,9 @@
 
 **As a: **sweepstake player
 
-**I want: **  follow bets
+**I want:**  follow bets
 
-**So that: The** sweepstake player follow  bets of other sweepstake player
+**So that:** The sweepstake player follow  bets of other sweepstake player
 
 
 
