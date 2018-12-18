@@ -1,8 +1,8 @@
 **Card 1**
 
-**Who:** Owner of Sweepstake
-
-**What:** self-registration, create group, add participants, create Sweepstake, monitor betting, view and share results and rankings
+**As a:** Owner of Sweepstake
+**I want:** self-registration
+**So that:** log on to the system and use its features
 
 **Card 2**
 
