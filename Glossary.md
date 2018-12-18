@@ -1,13 +1,12 @@
-**Sweepstakes**: It is a competition to see who is the best guess about scorecards and results of some game or competition.
+**Sweepstakes**: It is a competition to see who is the best sweepstake player about score and results of some game or competition.
+
+**Users**: These are system users that can be: **Owner of Sweepstakes**, which is the user who creates and chooses the settings of the ball within the system, can also be a guess.  And the **sweepstake player**, that is user that uses the system to give guesses about the result of games of the competitions of Sweepstakes that he participates.
 
 
-**Users**: These are system users that can be: **Owner of Sweepstakes**, which is the user who creates and chooses the settings of the ball within the system, can also be a guess.  And the **Palpiteiro**, that is user that uses the system to give guesses about the result of games of the competitions of Sweepstakes that he participates.
+**Members**: A set of players who are competing for sweepstake.
 
 
-**Members**: A set of players who are competing for Sweepstakes.
-
-
-**Betting**: A Scoreboard and/or Winner of some game that the hunter informs before closing the bets.
+**Betting**: A Scoreboard and/or Winner of some game that the sweepstake player informs before closing the bets.
 
 
 **Winner**: This is where it will show who hit the Sweepstakes games. Can be **WinnerScore**, which will show who hit the exact game score, or, **TimeWinner**, that will show who hit the team that would win regardless of having hit the board.
@@ -31,7 +30,10 @@
 **SpecificRanking**: Classification within a Sweepstakes ordered according to criteria chosen by the user Owner of the Sweepstakes.
 
 
-**Prize**: the winner will be awarded the end of the game can be a prize **Online**: The award is made via the system, for example via PayPal account or it can be **Offline**: the awards are made outside the system, for example the payment by hand or on a particular winner account.
+****: the winner will be awarded the end of the game can be a prize **Online**: The award is made via the system, for example via PayPal account or it can be **Offline**: the awards are made outside the system, for example the payment by hand or on a particular winner account.
 
 
 **Financial**: It is where the guesser will make the "payment" of your bet if the stake that participates has bet with prize.
+
+
+**Contribution**: The Owner of Sweepstakes  and the sweepstake player see the total value of the bets  and the form that will be divided the contribution between the winners of the sweepstake
