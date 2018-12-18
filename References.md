@@ -1,0 +1,1 @@
+* WAZLAWICK, Raul Sidnei. **_Análise e Projeto de Sistemas de Informação Orientados a Objetos_**. Rio de Janeiro: Elsevier, 2004. 8ª Ed.
