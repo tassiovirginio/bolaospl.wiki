@@ -67,6 +67,17 @@ The requirements specification was defined based on Figure 1: Feature Model of t
   * **Category**: Business.
 
 
+**F5 - Receive invitations**: The system should allow users to request participation in a Sweepstakes.
+
+**Related Features**: 
+
+* **NF5.1:**  Receiving invitation
+  * **Restriction**: You must receive an invitation to participate in Sweepstakes by e-mail.
+  * **Category**: Business.
+
+* **NF5.2:**  Invitation Authorization
+  * **Restriction**: The owner of Sweepstakes should see a screen with invitations received and a button to authorize or deny user participation.
+  * **Category**: Interface.
 
 
 
