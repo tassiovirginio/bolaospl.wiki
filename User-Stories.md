@@ -55,6 +55,13 @@
 
 **So that:** The sweepstake player follow  bets of other sweepstake player
 
+**8**
+
+**As a:** sweepstake player
+
+**I want:**   view bet close
+**So that:** The sweepstake player follow closes the betting
+
 
 
 
