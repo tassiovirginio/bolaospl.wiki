@@ -1,7 +1,9 @@
 **Card 1**
 
 **As a:** Owner of Sweepstake
+
 **I want:** self-registration
+
 **So that:** log on to the system and use its features
 
 **Card 2**
