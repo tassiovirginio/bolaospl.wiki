@@ -10,6 +10,7 @@
 
 
 **Who:** sweepstake player
+
 **What:** self-registration,request invitation to the sweepstake,place a bets, 
 follow bets, view bet close, results and rankings.
 
