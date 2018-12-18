@@ -1,5 +1,5 @@
 
-**1.**
+**C1.**
 
 **As a:** Owner of Sweepstake and Sweepstake Player
 
@@ -7,7 +7,7 @@
 
 **So that:** log on to the system and use its features
 
-**2.**
+**C2.**
 
 **As a:** Owner of Sweepstake
 
@@ -15,7 +15,7 @@
 
 **So that:** add participants and create the sweepstake
 
-**3.**
+**C3.**
 
 **As a:** Owner of Sweepstake
 
@@ -23,7 +23,7 @@
 
 **So that**: Choose participating games, set bet opening and closing dates, accept requests from other participants to get into the Sweepstake
 
-**4.**
+**C4.**
 
 **As a:** Owner of Sweepstake and sweepstake player
 
@@ -31,7 +31,7 @@
 
 **So that:** Choose participating games, set bet opening and closing dates, accept requests from other participants to get into the Sweepstake
 
-**5.**
+**C5.**
 
 **As a:** sweepstake player
 
@@ -39,7 +39,7 @@
 
 **So that:**  to make bet the sweepstake player needs to participate in the bet
 
-**6.**
+**C6.**
 
 **As a**: sweepstake player
 
@@ -47,7 +47,7 @@
 
 **So that:** The sweepstake player needs to bet a result of game to be participating in the sweepstake
 
-**7.**
+**C7.**
 
 **As a:** sweepstake player
 
@@ -55,7 +55,7 @@
 
 **So that:** The sweepstake player follow  bets of other sweepstake player
 
-**8.**
+**C8.**
 
 **As a:** sweepstake player
 
