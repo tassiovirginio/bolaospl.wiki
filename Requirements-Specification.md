@@ -54,7 +54,7 @@ The requirements specification was defined based on Figure 1: Feature Model of t
   * **Category**: Business
 
 * **NF3.4:** Sweepstakes Closing
-* **Restriction**: The Sweepstakes user must define the date and time of the sweepstakes' registration. Then, the closing done automatically by the system based on these data.
+  * **Restriction**: The Sweepstakes user must define the date and time of the sweepstakes' registration. Then, the closing done automatically by the system based on these data.
   * **Category**: Business
 
 
