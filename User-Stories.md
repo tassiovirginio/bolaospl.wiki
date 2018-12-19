@@ -3,22 +3,22 @@
 1. The user signs up
 1. The user signs in the system
 1. The user creates a group
-*   -The user gives a name for the group
-*   -The user gives a description of the group
-*   -The user can save group data
-*   -The user can invite members
-Create sweepstake
-     - Choose a game from some championship available in the database
-     - Defines score for winners
-     - Defines prize for winners
-     - Defines the date for starting the betting
-     - Defines the date for closing the betting
-     - Send invitation to other users to do their betting in your sweepstake or accepts an invitation.
-     - Manage and record bettings being done
-Record and Analysis betting closing
-     - View the sweepstake result
-     - View the sweepstake ranking
-Shares the sweepstake ranking and result with all those who have participated
+*   The user gives a name for the group
+*   The user gives a description of the group
+*   The user can save group data
+*   The user can invite members
+1. Create sweepstake
+*      Choose a game from some championship available in the database
+*      Defines score for winners
+*      Defines prize for winners
+*      Defines the date for starting the betting
+*      Defines the date for closing the betting
+*      Send invitation to other users to do their betting in your sweepstake or accepts an invitation.
+*      Manage and record bettings being done
+1. Record and Analysis betting closing
+*      View the sweepstake result
+*      View the sweepstake ranking
+1. Shares the sweepstake ranking and result with all those who have participated
 
 
 **C1.**
