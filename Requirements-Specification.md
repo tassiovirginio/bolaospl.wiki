@@ -60,7 +60,7 @@ The Product Requirements Specification was defined based in the Project's Featur
 
 **F4 - Invite Members**: The system must allow users to be invited to participate in Sweepstake. The user with invitation permissions is called promoter.
 
-**Related Features**: 
+**Related Features**:  Sweepstakes; Betting;
 
 * **NF4.1:**  Invitation sending
   * **Restriction**: The invitation to participate in the promotion must be sent by e-mail.
