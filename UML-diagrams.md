@@ -11,5 +11,8 @@
 ![](https://github.com/tassiovirginio/bolaospl/blob/master/images/Diagrama%20de%20Uso%20CriarBol%C3%A3o.png)
 **Use Case Diagram Financial**
 ![](https://github.com/tassiovirginio/bolaospl/blob/master/images/financeiro.png)
+**Use Case Diagram Ranking**
+
+![](https://github.com/tassiovirginio/bolaospl/blob/master/images/Ranking.png)
 ## 2. Class Diagrams
 ![](https://raw.githubusercontent.com/tassiovirginio/bolaospl/master/images/class_diagram_SISBOLAO20181218.png)
