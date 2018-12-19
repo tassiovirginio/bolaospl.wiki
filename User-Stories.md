@@ -87,7 +87,7 @@
 
 
 
-**Bettor User stories: **
+* Bettor User stories:
 
 As a: sweepstake player
 I want: request invitation for a sweepstake
