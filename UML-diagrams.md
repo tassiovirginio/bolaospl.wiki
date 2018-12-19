@@ -7,11 +7,13 @@
  **Use Case Diagram User**
 ![](https://github.com/tassiovirginio/bolaospl/blob/master/images/Diagrama%20de%20Uso%20Usuario.png)
 
-**Use Case Digram Sweepstakes**
+**Use Case Diagram Sweepstakes**
 ![](https://github.com/tassiovirginio/bolaospl/blob/master/images/Diagrama%20de%20Uso%20CriarBol%C3%A3o.png)
 
-**Use Case Diagram Financial**
+**Use Case Diagram Championship**
+![](https://github.com/tassiovirginio/bolaospl/blob/master/images/Campeonato_.png)
 
+**Use Case Diagram Financial**
 ![](https://github.com/tassiovirginio/bolaospl/blob/master/images/Financeiro_.png)
 
 
