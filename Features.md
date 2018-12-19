@@ -4,7 +4,7 @@ This section describes the features of the SISBOLAO Project, its type (Mandatory
 
 **Type**: Mandatory
 
-**Description**: The BASE feature is responsible for managing the basic functions of the system. It has a set of child feature: Login (Mandatory), UserRegistration (Mandatory), RecoverPassword (Mandatory) and Database (Mandatory). The Database has a set of child feature: H2 (Alternative), MySql (Alternative), HSBD (Alternative).
+**Description**: The BASE feature is responsible for managing the basic functions of the system. It has a set of child features: Login (Mandatory), UserRegistration (Mandatory), RecoverPassword (Mandatory) and Database (Mandatory). The Database has a set of child features too: H2 (Alternative), MySql (Alternative), HSBD (Alternative).
 
 **Related Classes**:
 
@@ -15,11 +15,11 @@ This section describes the features of the SISBOLAO Project, its type (Mandatory
 
 
 
-### **Feature**: Championships
+### **Feature**: Championship
 
 **Type**: Mandatory
 
-**Description**: The CHAMPIONSHIP feature is responsible for managing the existing championships in the system. It has a set of child feature: Cup (OR) and RunningPoints (OR). The Cup has a child feature: GroupStage (Alternative) and PlayOff (Alternative).
+**Description**: The CHAMPIONSHIP feature is responsible for managing the existing championships in the system. It has a set of child features: Cup (OR) and RunningPoints (OR). The Cup has children features too: GroupStage (Alternative) and PlayOff (Alternative).
 
 **Related Classes**:
 
@@ -33,7 +33,7 @@ This section describes the features of the SISBOLAO Project, its type (Mandatory
 
 **Type**: Mandatory
 
-**Description**: The Sweepstakes feature is responsible for sweepstake management activities. It has a set of child feature: Betting (Mandatory), Results (Mandatory), SpecificRanking (Optional), Members (Mandatory), Awards (Optional). The Betting feature has a set of child feature: Winner (Mandatory) and Scoreboard (Mandatory). The Winner feature has a child feature: WinnerScore (Alternative) and TimeWinner (Alternative). The Awards feature has a child feature: Online (Alternative) and Offline (Alternative).
+**Description**: The Sweepstakes feature is responsible for sweepstake management activities. It has a set of child features: Betting (Mandatory), Results (Mandatory), SpecificRanking (Optional), Members (Mandatory), Awards (Optional). The Betting feature has a set of child features: Winner (Mandatory) and Scoreboard (Mandatory). The Winner feature has children features: WinnerScore (Alternative) and TimeWinner (Alternative). The Awards feature has children features: Online (Alternative) and Offline (Alternative).
 
 **Related Classes**:
 
@@ -61,7 +61,7 @@ This section describes the features of the SISBOLAO Project, its type (Mandatory
 
 **Type**: Optional.
 
-**Description**: The Financial feature is responsible for the financial management of the system. It has a child feature Contribution (Optional).
+**Description**: The Financial feature is responsible for the financial management of the system. It has a child feature called Contribution (Optional).
 
 **Related Classes**:
 
