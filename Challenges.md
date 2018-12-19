@@ -1,24 +1,23 @@
-Developing a Product Line (SPL) Software Project is a complex activity and involves many activities, and consequently many challenges. The SISBOLAO project allowed us to apply the theoretical knowledge acquired in the discipline of Software Reuse, in the development of an SPL. The challenges encountered were in the most diverse areas of the project, as listed below:
+Developing a Software Product Line (SPL) is a complex activity and involves many activities, including lots of challenges. The SISBOLAO project allowed us to apply the academic knowledge acquired in the discipline of Software Reuse, for the development of an SPL. The challenges encountered were placed in many areas of the project, as listed below:
 
-* **Knowledge of Project Domain**: The first challenge was to know and understand the domain of the project: How a system works; Evaluation of other projects in the same domain; What are the minimum functionalities required.
-
-
-* **Project Scope Definition**: We had a few moments of Brainstorming in order to list everything we considered necessary for the operation of the system. Many ideas and with limited time, it is necessary to define what would be implemented in the Beta version of the system and what would be for the next versions.
+* **Project's Domain**: The first challenge was to get to know and understand the domain of the project. We did this by evaluating other projects in the same domain and discovering what were the minimal requirements needed.
 
 
-* **Definition of work teams**: A project of such complexity needs to be developed as a team. One challenge we encountered was to divide the necessary activities according to the abilities of each team member, so that in the end, the project could be delivered.
+* **Project's Scope Definition**: We had a few moments of Brainstorming in order to list everything we considered necessary for the operation of the system. We came across many ideas, but due to the limited time, it was necessary to establish a set of features for developing an MVP solution and guidance for the next versions.
 
 
-* **Choice of architecture**: To make an SPL requires the use of several tools, and having them work together to have the architecture that allows us to implement the project was one of the biggest challenges encountered.
+* **Definition of work teams**: A project with such complexity needs to be developed as a team. One challenge we encountered was to divide the necessary activities according to the abilities of each team member so that in the end, the project could be delivered with the best quality as possible.
 
 
-* **Creating System Documentation**: There is a lot of documentation for systems documentation, however, we had difficulty finding appropriate documentation templates for SPL. The team then worked on customizing the existing standards, adapting to SPL.
+* **Choice of architecture**: Creating a Product Line requires the use of several tools, having them working together was one of the biggest challenges encountered.
 
 
-* **Defining Patterns**: Defining standards to be used is a complex task, especially when working in teams.
+* **System Documentation**: There are a lot of documentation for Software Systems, but we had difficulty in finding templates for appropriate SPL documentation. The team mostly worked on customizing the existing standards, adapting to Software Product Line.
 
 
-* **Time Management**: Many tasks and little time, prioritize what is indispensable and add what can be improvement, for this it is necessary to manage time, by member and by team.
+* **Defining Patterns**: Defining standards to be used is a complex task, especially when working in teams, we adopted the following strategy. If you are the one responsible for a target task, we will follow your pattern an adapt ourselves to it, in this way we could minimize the amount of learning needed to do each task.
 
 
-Although with all these challenges encountered, developing the SISBOLAO provided the team to understand the concepts of: Reuse, Software Product Line, and learn how to use them in developing a practical and useful tool for the community.
+* **Time Management**: A project to be done in 4 weeks needs an excellent time management and team effort, We priorized what was indispensable, in weekly sprints. One agravant for the viability of the project in this short period of time was the fact that some team members had less time to be working than others, this difficulty was supered with the already mentioned team effort, one would cover the other no matter why, the Trello tool helped in the whole process.
+
+Although with all these challenges encountered, developing the SISBOLAO provided to the team an understanding the concepts of Reuse and Software Product Line, while building a practical and useful tool for the community and success example to the academy.
