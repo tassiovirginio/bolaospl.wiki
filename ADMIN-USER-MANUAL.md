@@ -4,7 +4,7 @@ SISBOLÃO is a tool based on the concept of sweepstakes, a mode of betting where
 
 
 
-**Figure 1: **Login Page
+**Figure 1:** Login Page
 
 ## Starting Operations on the SISBOLAO
 
