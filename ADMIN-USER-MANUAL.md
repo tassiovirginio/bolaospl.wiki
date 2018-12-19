@@ -1,4 +1,4 @@
-## **ABOUT THE SYSTEM **
+##**ABOUT THE SYSTEM **
 
 SISBOLÃO is a tool based on the concept of sweepstakes, a mode of betting where the guesser can bet on the outcome of a future event, usually sporting like the goals of a football match or a championship winner.
 
