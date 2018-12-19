@@ -4,8 +4,7 @@
 
 **Use Case Diagram GUI** 
                                                                         
-https://github.com/tassiovirginio/bolaospl/blob/master/images/_GUI_.png
-
+![](https://github.com/tassiovirginio/bolaospl/blob/master/images/_GUI_.png)
  **Use Case Diagram User**
 ![](https://github.com/tassiovirginio/bolaospl/blob/master/images/Diagrama%20de%20Uso%20Usuario.png)
 
