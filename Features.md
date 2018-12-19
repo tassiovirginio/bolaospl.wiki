@@ -6,11 +6,9 @@ This section describes the features of the SISBOLAO Project, its type (Mandatory
 
 **Description**: The BASE feature is responsible for managing the basic functions of the system. It has a set of child features: Login (Mandatory), UserRegistration (Mandatory), RecoverPassword (Mandatory) and Database (Mandatory). The Database has a set of child features too: H2 (Alternative), MySql (Alternative), HSBD (Alternative).
 
-**Related Classes**:
+**Related Classes**: WicketApllication.java; application.properties; UsuarioBusiness.java; UsuarioDAO.java; Usuario.java; LoginPage.java; SignUpPage.java; RecuperarPage.java.
 
-**Related Pages**:  
-
-**Implementation Status**: 
+**Related Pages**:  LoginPage.html; SignUpPage.html; RecuperarPage.html.
 
 
 
@@ -21,11 +19,9 @@ This section describes the features of the SISBOLAO Project, its type (Mandatory
 
 **Description**: The CHAMPIONSHIP feature is responsible for managing the existing championships in the system. It has a set of child features: Cup (OR) and RunningPoints (OR). The Cup has children features too: GroupStage (Alternative) and PlayOff (Alternative).
 
-**Related Classes**:
+**Related Classes**: 
 
 **Related Pages**:
-
-**Implementation Status**:
 
 
 
@@ -39,8 +35,6 @@ This section describes the features of the SISBOLAO Project, its type (Mandatory
 
 **Related Pages**:
 
-**Implementation Status**:
-
 
 
 ### **Feature**: Ranking
@@ -53,8 +47,6 @@ This section describes the features of the SISBOLAO Project, its type (Mandatory
 
 **Related Pages**:
 
-**Implementation Status**:
-
 
 
 ### **Feature**: Financial
@@ -66,8 +58,6 @@ This section describes the features of the SISBOLAO Project, its type (Mandatory
 **Related Classes**:
 
 **Related Pages**:
-
-**Implementation Status**:
 
 
 
