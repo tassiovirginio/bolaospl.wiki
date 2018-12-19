@@ -1,24 +1,24 @@
 **Owner User stories: **
 
-* The user signs up
-* The user signs in the system
-* The user creates a group
-*        - The user gives a name for the group
-* 	 - The user gives a description for the group
-* 	 - The user can save group data
-* 	 - The user can invite members
-* Create sweepstake
-*        - Choose a game from some championship available in the database
-*        - Defines score for winners
-*        - Defines prize for winners
-*        - Defines date for starting the betting
-*        - Defines date for closing the betting
-*        - Send invitation to other users do their betting in your sweepstake or accepts an invitation.
-*        - Manage and record bettings being done
-* Record and Analysis betting closing
-*        - View the sweepstake result
-*        - View the sweepstake ranking
-* Shares the sweepstake ranking and result with all those who have participated
+1. The user signs up
+1. The user signs in the system
+1. The user creates a group
+1.      - The user gives a name for the group
+1.      - The user gives a description of the group
+1.      - The user can save group data
+1.      - The user can invite members
+Create sweepstake
+     - Choose a game from some championship available in the database
+     - Defines score for winners
+     - Defines prize for winners
+     - Defines the date for starting the betting
+     - Defines the date for closing the betting
+     - Send invitation to other users to do their betting in your sweepstake or accepts an invitation.
+     - Manage and record bettings being done
+Record and Analysis betting closing
+     - View the sweepstake result
+     - View the sweepstake ranking
+Shares the sweepstake ranking and result with all those who have participated
 
 
 **C1.**
