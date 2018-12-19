@@ -25,7 +25,7 @@ After cloning the project, open Eclipse to import the project and configure the 
 1. `Java Build Path`
 1. `Source add`: src/bolao/src/main/java
 
-
+![Figure 1: Source configuration](https://github.com/tassiovirginio/bolaospl/blob/master/images/DeveloperDocumentation/01.png?raw=true)
 # 4. Running the system
 
 # 5. Implementing new features
