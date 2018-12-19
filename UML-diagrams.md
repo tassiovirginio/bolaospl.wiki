@@ -2,9 +2,9 @@
 **Use Case Diagram Database**
 ![](https://github.com/tassiovirginio/bolaospl/blob/master/images/Database_.png)
 
-**Use Case Diagram GUI** 
-                                                                        
+**Use Case Diagram GUI**                                                        
 ![](https://github.com/tassiovirginio/bolaospl/blob/master/images/gui_caso%20de%20uso.png)
+
  **Use Case Diagram User**
 ![](https://github.com/tassiovirginio/bolaospl/blob/master/images/Diagrama%20de%20Uso%20Usuario.png)
 
