@@ -1,13 +1,13 @@
 **Owner User stories: **
 
 1. The user signs up
-1. The user signs in the system
-1. The user creates a group
-*   The user gives a name for the group
-*   The user gives a description of the group
-*   The user can save group data
-*   The user can invite members
-1. Create sweepstake
+2. The user signs in the system
+3. The user creates a group
+..*The user gives a name for the group
+..*The user gives a description of the group
+..*The user can save group data
+..*The user can invite members
+4. Create sweepstake
 *      Choose a game from some championship available in the database
 *      Defines score for winners
 *      Defines prize for winners
