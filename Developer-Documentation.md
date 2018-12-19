@@ -16,6 +16,16 @@ Taking into account that the system will be developed for the WEB platform and i
 
 # 3. Project code
 
+For code versioning and teamwork, GitHub, a source code hosting platform with version control using Git, was used. To clone the GitHub project, open the terminal and enter the following command:
+
+`$ git clone https://github.com/tassiovirginio/bolaospl`
+	
+After cloning the project, open Eclipse to import the project and configure the source by accessing:
+1. `Properties`
+1. `Java Build Path`
+1. `Source add`: src/bolao/src/main/java
+
+
 # 4. Running the system
 
 # 5. Implementing new features
