@@ -1,4 +1,4 @@
-## **ABOUT THE SYSTEM **
+## *ABOUT THE SYSTEM*
 
 SISBOLÃO is a tool based on the concept of sweepstakes, a mode of betting where the guesser can bet on the outcome of a future event, usually sporting like the goals of a football match or a championship winner.
 
@@ -9,7 +9,7 @@ SISBOLÃO is a tool based on the concept of sweepstakes, a mode of betting where
 
 For be able to access SISBOLAO, the user need to sign up first, through a button **CREATE ACCOUNT**, then he will be redirected to the signup page.
 
-https://github.com/tassiovirginio/bolaospl/blob/master/images/Manual%20do%20usu%C3%A1rio/2.png?raw=true
+![](https://github.com/tassiovirginio/bolaospl/blob/master/images/Manual%20do%20usu%C3%A1rio/2.png?raw=true)
 
 **Figure 2:** User registration screen
 
