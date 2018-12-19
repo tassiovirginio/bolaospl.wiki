@@ -21,12 +21,32 @@ For code versioning and teamwork, GitHub, a source code hosting platform with ve
 `$ git clone https://github.com/tassiovirginio/bolaospl`
 	
 After cloning the project, open Eclipse to import the project and configure the source by accessing:
-1. `Properties`
-1. `Java Build Path`
-1. `Source add`: src/bolao/src/main/java
+     1. `Properties`
+     2. `Java Build Path`
+     3. `Source add`: src/bolao/src/main/java
 
-![Figure 1: Source configuration](https://github.com/tassiovirginio/bolaospl/blob/master/images/DeveloperDocumentation/01.png?raw=true)
+![](https://github.com/tassiovirginio/bolaospl/blob/master/images/DeveloperDocumentation/01.png?raw=true)
+**Figure 1:** Source configuration
+
 # 4. Running the system
+
+With the environment set up and the project cloned, we can test if the application is running normally. Open the project folder from the terminal where the project was cloned and run the `cd project_folder` command and then boot the server with the `gradle appRun` command.
+
+The project configuration will begin and the port will also be informed to access the system (Figure 2).
+
+![](https://github.com/tassiovirginio/bolaospl/blob/master/images/DeveloperDocumentation/02.png?raw=true)
+**Figure 2:** Server initialized
+
+The `gradle `can also be integrated as a plugin in the Eclipse IDE, the steps for this setting can be found on the site itself with the Gradle [Eclipse Pluing](https://docs.gradle.org/current/userguide/eclipse_plugin.html#sec:eclipse_configuration) documentation . In this case, the server can only be started with the Run button (Figure 3). 
+
+![](https://github.com/tassiovirginio/bolaospl/blob/master/images/DeveloperDocumentation/03.png?raw=true)
+**Figure 3:** Using the gradle plugin in Eclipse
+
+After the server is started, in a browser, open the browser and access the address that was specified to open the system (Figure 4).
+
+![](https://github.com/tassiovirginio/bolaospl/blob/master/images/DeveloperDocumentation/04.png?raw=true)
+**Figure 4:** Accessing the system
+
 
 # 5. Implementing new features
 
