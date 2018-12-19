@@ -35,9 +35,13 @@ Here is the description of each Icon:
 **## Icon Description**
 
 **“Dashboard”:** provides all system functionality
-**“Ranking”:** informs the user the and/or / partial ranking of the sweepstakes .
+
+**“Ranking”:** informs the user the and/or / partial ranking of the sweepstakes.
+
 **“Championships”:** makes available all the championships registered in the system and adds new championship.
+
 **“Games”:** informs all available games in the system and can add new game
+
 **“Users”:** Shows all system users
 
 
@@ -59,4 +63,4 @@ Clicking on the **Games** icon will take you to the following screen:
 
 Clicking on the **Users **icon will take you to the following screen:
 
-**Figure 11: **Games Screen
+**Figure 11: ** Games Screen
