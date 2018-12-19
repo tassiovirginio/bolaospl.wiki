@@ -26,6 +26,7 @@ After cloning the project, open Eclipse to import the project and configure the 
      3. `Source add`: src/bolao/src/main/java
 
 ![](https://github.com/tassiovirginio/bolaospl/blob/master/images/DeveloperDocumentation/01.png?raw=true)
+
 **Figure 1:** Source configuration
 
 # 4. Running the system
@@ -35,20 +36,66 @@ With the environment set up and the project cloned, we can test if the applicati
 The project configuration will begin and the port will also be informed to access the system (Figure 2).
 
 ![](https://github.com/tassiovirginio/bolaospl/blob/master/images/DeveloperDocumentation/02.png?raw=true)
+
 **Figure 2:** Server initialized
 
 The `gradle `can also be integrated as a plugin in the Eclipse IDE, the steps for this setting can be found on the site itself with the Gradle [Eclipse Pluing](https://docs.gradle.org/current/userguide/eclipse_plugin.html#sec:eclipse_configuration) documentation . In this case, the server can only be started with the Run button (Figure 3). 
 
 ![](https://github.com/tassiovirginio/bolaospl/blob/master/images/DeveloperDocumentation/03.png?raw=true)
+
 **Figure 3:** Using the gradle plugin in Eclipse
 
 After the server is started, in a browser, open the browser and access the address that was specified to open the system (Figure 4).
 
 ![](https://github.com/tassiovirginio/bolaospl/blob/master/images/DeveloperDocumentation/04.png?raw=true)
+
 **Figure 4:** Accessing the system
 
-
 # 5. Implementing new features
+
+To exemplify the deployment of a new feature in the system, we used the example of the Winner feature with its alternative daughter features WinnerScore and TimeWinner. Follow the steps listed below to add a new feature:
+
+**1. Access the file `model.xml` (at the root of the project) in the Feature Diagram view**
+
+![](https://github.com/tassiovirginio/bolaospl/blob/master/images/DeveloperDocumentation/05.png?raw=true)
+
+**Figure 5:**Feature Model Preview Mode
+
+**2. Add feature in Model Feature**
+
+![](https://github.com/tassiovirginio/bolaospl/blob/master/images/DeveloperDocumentation/06.png?raw=true)
+
+**Imagem 6:** Adding features to diagram
+
+**3. Implementation**
+
+The design was done following the Model-view-controller (MVC) standard. For the Feature Winner example, a model entity, a business class (model), three html (view) pages and three controller files corresponding to each screen were implemented. the modified files list was specified in Table 1. The list with modified files was specified in Table 1.
+
+**Table 1:** Files modified for the implementation of Winner Score and TimeWinner
+
+![](https://github.com/tassiovirginio/bolaospl/blob/master/images/DeveloperDocumentation/Tabela.png?raw=true)
+
+On lines 18 to 26 of the source code of the Bets entity shown in the figure down below, you can see the use of conditional compilation for alternative features. This means that lines 19 and 20 will only be compiled if the WinnerScore feature configuration is selected, in the same way for line 25 that depends on the Feature TimeWinner. The getters and setters methods were also included in the conditional compilation.
+
+![](https://github.com/tassiovirginio/bolaospl/blob/master/images/DeveloperDocumentation/07.png?raw=true)
+
+Figure 7: Code snippet of the Bet.java file with compilation conditional of alternative features
+
+In the controller must also be specified the features that are not mandatory, that is, variable features. Since mandatory features will be present on all line systems, they do not need to be annotated in the code.
+
+In Image 8, `the onSubmit ( )` method may behave differently depending on the configuration you have defined. If the bet is on a leaderboard, lines 64 and 65 will be compiled and the leaderboard entered by the user will be set to the betting object. If the product contains the TimeWinner feature, the TimeApost attribute is set by the option chosen by the user. On the other hand, if one of the features is not configured, its attributes will not be created, since they were not compiled conditionally in the model classes. 
+
+![](https://github.com/tassiovirginio/bolaospl/blob/master/images/DeveloperDocumentation/08.png?raw=true)
+
+**Figure 8:** Code snippet of the BetPage.java file with compilation conditional of alternative features
+
+The conditional compilation for the html files is also done using the same structure that was annotated in java (`// # ifdef Feature`), but within the comment tag in html, for example: `<! -- // # ifdef Feature -->` See Picture 9.
+
+![](https://github.com/tassiovirginio/bolaospl/blob/master/images/DeveloperDocumentation/09.png?raw=true)
+
+**Figure 9:** Code snippet of the BetPage.html file with compilation conditional of alternative features
+
+The process of analysis and scanning is being done by Antena, which runs through the java and html files, identifying the code snippets with the ` #ifdef` and `#endif` and remove or add them as needed.
 
 # 6. Product Generation
 
