@@ -79,7 +79,7 @@ On lines 18 to 26 of the source code of the Bets entity shown in the figure down
 
 ![](https://github.com/tassiovirginio/bolaospl/blob/master/images/DeveloperDocumentation/07.png?raw=true)
 
-Figure 7: Code snippet of the Bet.java file with compilation conditional of alternative features
+**Figure 7:** Code snippet of the Bet.java file with compilation conditional of alternative features
 
 In the controller must also be specified the features that are not mandatory, that is, variable features. Since mandatory features will be present on all line systems, they do not need to be annotated in the code.
 
@@ -99,7 +99,19 @@ The process of analysis and scanning is being done by Antena, which runs through
 
 # 6. Product Generation
 
+After the features are implemented in the system with their respective compilation identifiers, it is possible to generate the products of the line. To do so, you must choose the desired configuration in the `default.xml` file, located in the configs directory (FigureI 10).
 
+![](https://github.com/tassiovirginio/bolaospl/blob/master/images/DeveloperDocumentation/10.png?raw=true)
+
+**Figure 10:** Default configuration of products
+
+Then select the project, right-click and select the _FeatureIDE_ option, choosing the item _Product Generator_ (Figure 11).
+
+![](https://github.com/tassiovirginio/bolaospl/blob/master/images/DeveloperDocumentation/11.png?raw=true)
+
+**Figure 11:** Feature Generation by Feature IDE
+
+The products will be generated in the `products `directory, located at the root of the project. To run a product, access the desired product folder from the terminal and enter the `gradle appRun` command.
 
 # 7. Conclusion
 
