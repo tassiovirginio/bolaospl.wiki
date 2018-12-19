@@ -9,9 +9,12 @@
 
 **Use Case Digram Sweepstakes**
 ![](https://github.com/tassiovirginio/bolaospl/blob/master/images/Diagrama%20de%20Uso%20CriarBol%C3%A3o.png)
+
 **Use Case Diagram Financial**
+
 ![](https://github.com/tassiovirginio/bolaospl/blob/master/images/Financeiro_.png)
-![](https://github.com/tassiovirginio/bolaospl/blob/master/images/financeiro.png)
+
+
 **Use Case Diagram Ranking**
 
 ![](https://github.com/tassiovirginio/bolaospl/blob/master/images/Ranking.png)
