@@ -90,8 +90,8 @@
 **Bettor User stories: **
 
 As a: sweepstake player
-I want: make a bet in a sweepstake
-So that: to make bet the sweepstake player needs to be invited to the game
+I want: request invitation for a sweepstake
+So that: to make a bet the sweepstake player needs to be invited to the game
 
 
 As a: sweepstake player
