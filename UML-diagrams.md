@@ -3,7 +3,7 @@
 ![](https://github.com/tassiovirginio/bolaospl/blob/master/images/Diagrama%20de%20Uso%20Database.png)
 **Use Case Diagram GUI** 
                                                                         
-![](https://github.com/tassiovirginio/bolaospl/blob/master/images/Diagrama%20de%20uso%20GUI.png)
+![](https://github.com/tassiovirginio/bolaospl/blob/master/images/Diagrama%20de%20uso_GUI.png)
  **Use Case Diagram User**
 ![](https://github.com/tassiovirginio/bolaospl/blob/master/images/Diagrama%20de%20Uso%20Usuario.png)
 
