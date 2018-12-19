@@ -22,7 +22,7 @@ To change it’s the password, the user of SISBOLAO should tap in the **Forgotte
 
 After the user clicks in the forgotten password button, he will be prompted to a modal where he can receive a new password to his email:
 
-**Figure 4:**Password recovery screen
+**Figure 4:** Password recovery screen
 
 After logged, the user will be redirected to the System’s Dashboard, where will be shown the main functionalities of the system.
 
@@ -63,4 +63,4 @@ Clicking on the **Games** icon will take you to the following screen:
 
 Clicking on the **Users **icon will take you to the following screen:
 
-**Figure 11: ** Games Screen
+**Figure 11:** Games Screen
