@@ -59,7 +59,7 @@ To exemplify the deployment of a new feature in the system, we used the example 
 
 ![](https://github.com/tassiovirginio/bolaospl/blob/master/images/DeveloperDocumentation/05.png?raw=true)
 
-**Figure 5:**Feature Model Preview Mode
+**Figure 5:** Feature Model Preview Mode
 
 **2. Add feature in Model Feature**
 
