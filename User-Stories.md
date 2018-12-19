@@ -1,4 +1,4 @@
-* Owner User stories:
+### * Owner User stories:
 
 1. The user signs up
 2. The user signs in the system
@@ -87,7 +87,7 @@
 
 
 
-* Bettor User stories:
+### * Bettor User stories:
 
 As a: sweepstake player
 I want: request invitation for a sweepstake
