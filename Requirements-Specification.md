@@ -4,7 +4,7 @@ The Product Requirements Specification was defined based in the Project's Featur
 
 **F1 - Register user**: The system must allow the user's self-registration.
 
-**Related Features**: 
+**Related Features**: Base; UserRegistration; RecoverPassword; Database.
 
 * **NF1.1:** User Authentication 
   * **Restriction**: Authentication in the system is done by email and password.
@@ -15,7 +15,7 @@ The Product Requirements Specification was defined based in the Project's Featur
   * **Category**: Performance
 
 * **NF1.3:** User Identification 
-  * **Restriction**: When using the system the user will be identified by her nickname.
+  * **Restriction**: When using the system the user will be identified by her e-mail.
   * **Category**: Business
 
 * **NF1.4:** Recover Password 
@@ -26,7 +26,7 @@ The Product Requirements Specification was defined based in the Project's Featur
  
 **F2 - Register Sweepstake's Group Members**: The system must allow a user to be able to create a group of members to form a Sweepstake.
 
-**Related Features**: 
+**Related Features**: Sweepstake's; Members.
 
 * **NF2.1:** Access control  
   * **Restriction**: To create the user group, the user must be authenticated.
@@ -39,7 +39,7 @@ The Product Requirements Specification was defined based in the Project's Featur
 
 **F3 - Create Sweepstakes**: The system should allow the creation of a Sweepstakes, which is a game for betting in group for a single or a set of game(s).
 
-**Related Features**: Sweepstakes; Awards; Login.
+**Related Features**: Sweepstakes; Members; Betting.
 
 * **NF3.1:** Access control 
   * **Restriction**: To create Sweepstakes, the user must be authenticated.
@@ -60,16 +60,12 @@ The Product Requirements Specification was defined based in the Project's Featur
 
 **F4 - Invite Members**: The system must allow users to be invited to participate in Sweepstake. The user with invitation permissions is called promoter.
 
-**Related Features**:  Sweepstakes; Betting;
-
 * **NF4.1:**  Invitation sending
   * **Restriction**: The invitation to participate in the promotion must be sent by e-mail.
   * **Category**: Business.
 
 
 **F5 - Receive invitations**: The system should allow users to request participation in a Sweepstakes.
-
-**Related Features**: 
 
 * **NF5.1:**  Receiving invitation
   * **Restriction**: A user must receive an invitation by e-mail to participate in a Sweepstake.
@@ -82,7 +78,7 @@ The Product Requirements Specification was defined based in the Project's Featur
 
 **F6 - Register Betting**: The system must allow the user to make their betting on Sweepstakes.
 
-**Related Features**: 
+**Related Features**: Sweepstake; Betting.
 
 * **NF6.1:**  Access control
   * **Restriction**: To bet, the user must be authenticated.
@@ -99,7 +95,7 @@ The Product Requirements Specification was defined based in the Project's Featur
 
 **F7 - Register Championships**: The system must be a database with the Championships, so Sweepstakes are created for them.
 
-**Related Features**: 
+**Related Features**: Championships.
 
 * **NF7.1:**  Access control
   * **Restriction**: To register Championships, the user must be authenticated.
@@ -112,7 +108,7 @@ The Product Requirements Specification was defined based in the Project's Featur
 
 **F8 - Generate Sweepstakes Result**: The system must generate the Sweepstake Result.
 
-**Related Features**: 
+**Related Features**: Sweepstakes.
 
 * **NF8.1:**  Result Data
   * **Restriction**: The result of the Sweepstake will be based in the Betting page after the game is closed.
@@ -121,7 +117,7 @@ The Product Requirements Specification was defined based in the Project's Featur
 
 **F9 - Generate Ranking**: The system should generate the Winner Ranking.
 
-**Related Features**: 
+**Related Features**: Ranking; Sweepstakes.
 
 * **NF9.1:**  Ranking Type
   * **Restriction**: The Ranking can be to specific to Sweepstake and/or General (a set of Sweepstakes).
@@ -129,8 +125,6 @@ The Product Requirements Specification was defined based in the Project's Featur
 
 
 **F10 - Manage Awards**: The system must manage the Sweepstakes Awards form.
-
-**Related Features**: 
 
 * **NF10.1:**  Awards Type
   * **Restriction**: The Awards can be Online, made by a financial module manager of the Contribution by sweepstakes player in each game. Or, Offline, when the receipt of the Awards is not done via the system.
