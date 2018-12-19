@@ -12,12 +12,12 @@ Developing a Software Product Line (SPL) is a complex activity and involves many
 * **Choice of architecture**: Creating a Product Line requires the use of several tools, having them working together was one of the biggest challenges encountered.
 
 
-* **System Documentation**: There are a lot of documentation for Software Systems, but we had difficulty in finding templates for appropriate SPL documentation. The team mostly worked on customizing the existing standards, adapting to Software Product Line.
+* **System Documentation**: There is a lot of documentation for Software Systems, but we had difficulty in finding templates for appropriate SPL documentation. The team mostly worked on customizing the existing standards, adapting to Software Product Line.
 
 
 * **Defining Patterns**: Defining standards to be used is a complex task, especially when working in teams, we adopted the following strategy. If you are the one responsible for a target task, we will follow your pattern an adapt ourselves to it, in this way we could minimize the amount of learning needed to do each task.
 
 
-* **Time Management**: A project to be done in 4 weeks needs an excellent time management and team effort, We priorized what was indispensable, in weekly sprints. One agravant for the viability of the project in this short period of time was the fact that some team members had less time to be working than others, this difficulty was supered with the already mentioned team effort, one would cover the other no matter why, the Trello tool helped in the whole process.
+* **Time Management**: A project to be done in 4 weeks needs excellent time management and team effort, We prioritized what was indispensable, in weekly sprints. One aggravate for the viability of the project in this short period of time was the fact that some team members had less time to be working than others, this difficulty was overcome with the already mentioned team effort, one team member would cover the other no matter why, the Trello tool helped in the whole process.
 
 Although with all these challenges encountered, developing the SISBOLAO provided to the team an understanding the concepts of Reuse and Software Product Line, while building a practical and useful tool for the community and success example to the academy.
