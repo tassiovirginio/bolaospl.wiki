@@ -6,7 +6,7 @@ Developing a Software Product Line (SPL) is a complex activity and involves many
 * **Project's Scope Definition**: We had a few moments of Brainstorming in order to list everything we considered necessary for the operation of the system. We came across many ideas, but due to the limited time, it was necessary to establish a set of features for developing an MVP solution and guidance for the next versions.
 
 
-* **Definition of work teams**: A project with such complexity needs to be developed as a team. One challenge we encountered was to divide the necessary activities according to the abilities of each team member so that in the end, the project could be delivered with the best quality as possible.
+* **Definition of working teams**: A project with such complexity needs to be developed as a team. One challenge we encountered was to divide the necessary activities according to the abilities of each team member so that in the end, the project could be delivered with the best quality as possible.
 
 
 * **Choice of architecture**: Creating a Product Line requires the use of several tools, having them working together was one of the biggest challenges encountered.
