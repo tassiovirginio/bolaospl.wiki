@@ -11,7 +11,7 @@
 
 **As a:** Owner of Sweepstake
 
-**I want:**  create group
+**I want:**  create a group
 
 **So that:** add participants and create the sweepstake
 
@@ -21,11 +21,11 @@
 
 **I want:**  create Sweepstake
 
-**So that**: Choose participating games, set bet opening and closing dates, accept requests from other participants to get into the Sweepstake
+**So that**: Choose participating games, set bet opening and closing dates, add other participants sending requestsand creating/importing a group already known.
 
 **C4.**
 
-**As a:** Owner of Sweepstake and sweepstake player
+**As a:** Owner of Sweepstake and Sweepstake Player
 
 **I want:**  view and share results and rankings
 
@@ -37,15 +37,15 @@
 
 **I want:** request invitation to the sweepstake
 
-**So that:**  to make bet the sweepstake player needs to participate in the bet
+**So that:**  To bet the bettor needs to be invited to the game
 
 **C6.**
 
 **As a**: sweepstake player
 
-**I want:**  place a bets
+**I want:**  Do bets
 
-**So that:** The sweepstake player needs to bet a result of game to be participating in the sweepstake
+**So that:** The sweepstake player needs begin the betting to be officially participating in the game
 
 **C7.**
 
@@ -53,16 +53,15 @@
 
 **I want:**  follow bets
 
-**So that:** The sweepstake player follow  bets of other sweepstake player
+**So that:** The sweepstake player follow  bets of another sweepstake player
 
 **C8.**
 
 **As a:** sweepstake player
 
-**I want:**   view bet close
+**I want:**   view end time for betting
 
-**So that:** The sweepstake player follow closes the betting
-
+**So that:** The sweepstake player must see the date limit for him to make a bet
 
 
 
