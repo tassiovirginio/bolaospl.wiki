@@ -3,10 +3,10 @@
 1. The user signs up
 1. The user signs in the system
 1. The user creates a group
-1.      - The user gives a name for the group
-1.      - The user gives a description of the group
-1.      - The user can save group data
-1.      - The user can invite members
+  *The user gives a name for the group
+  *The user gives a description of the group
+  *The user can save group data
+  *The user can invite members
 Create sweepstake
      - Choose a game from some championship available in the database
      - Defines score for winners
