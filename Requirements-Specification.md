@@ -7,19 +7,19 @@ The Product Requirements Specification was defined based in the Project's Featur
 **Related Features**: Base; UserRegistration; RecoverPassword; Database.
 
 * **NF1.1:** User Authentication 
-  * **Restriction**: Authentication in the system is done by email and password.
+  * **Constraints**: Authentication in the system is done by email and password.
   * **Category**: Safety
 
 * **NF1.2:** Number of users
-  * **Restriction**: The system should allow an unlimited number of users.
+  * **Constraints**: The system should allow an unlimited number of users.
   * **Category**: Performance
 
 * **NF1.3:** User Identification 
-  * **Restriction**: When using the system the user will be identified by her e-mail.
+  * **Constraints**: When using the system the user will be identified by her e-mail.
   * **Category**: Business
 
 * **NF1.4:** Recover Password 
-  * **Restriction**: The system should allow the user to recover his password.
+  * **Constraints**: The system should allow the user to recover his password.
   * **Category**: Safety
 
 
@@ -29,11 +29,11 @@ The Product Requirements Specification was defined based in the Project's Featur
 **Related Features**: Sweepstake's; Members.
 
 * **NF2.1:** Access control  
-  * **Restriction**: To create the user group, the user must be authenticated.
+  * **Constraints**: To create the user group, the user must be authenticated.
   * **Category**: Safety
 
 * **NF2.2:** Identification of the User group  
-  * **Restriction**: The user group must be identified by a name.
+  * **Constraints**: The user group must be identified by a name.
   * **Category**: Business
 
 
@@ -42,37 +42,37 @@ The Product Requirements Specification was defined based in the Project's Featur
 **Related Features**: Sweepstakes; Members; Betting.
 
 * **NF3.1:** Access control 
-  * **Restriction**: To create Sweepstakes, the user must be authenticated.
+  * **Constraints**: To create Sweepstakes, the user must be authenticated.
   * **Category**: Safety
 
 * **NF3.2:** Have a group of users  
-  * **Restriction**: Sweepstakes can only be created after a user group is created or assigned. A Sweepstake must belong to a group of users.
+  * **Constraints**: Sweepstakes can only be created after a user group is created or assigned. A Sweepstake must belong to a group of users.
   * **Category**: Business
 
 * **NF3.3:** User Identification
-  * **Restriction**: Each user must be identified in a Sweepstake by their login (nickname).
+  * **Constraints**: Each user must be identified in a Sweepstake by their login (nickname).
   * **Category**: Business
 
 * **NF3.4:** Sweepstakes Closing
-  * **Restriction**: The Sweepstake user must define the date and time of the closing. Then, the system will automatically close the game according to data-informed.
+  * **Constraints**: The Sweepstake user must define the date and time of the closing. Then, the system will automatically close the game according to data-informed.
   * **Category**: Business
 
 
 **F4 - Invite Members**: The system must allow users to be invited to participate in Sweepstake. The user with invitation permissions is called promoter.
 
 * **NF4.1:**  Invitation sending
-  * **Restriction**: The invitation to participate in the promotion must be sent by e-mail.
+  * **Constraints**: The invitation to participate in the promotion must be sent by e-mail.
   * **Category**: Business.
 
 
 **F5 - Receive invitations**: The system should allow users to request participation in a Sweepstakes.
 
 * **NF5.1:**  Receiving invitation
-  * **Restriction**: A user must receive an invitation by e-mail to participate in a Sweepstake.
+  * **Constraints**: A user must receive an invitation by e-mail to participate in a Sweepstake.
   * **Category**: Business.
 
 * **NF5.2:**  Invitation Authorization
-  * **Restriction**: The owner of a Sweepstake should see the invitations received and a button call can authorize or deny user participation.
+  * **Constraints**: The owner of a Sweepstake should see the invitations received and a button call can authorize or deny user participation.
   * **Category**: Interface.
 
 
@@ -81,15 +81,15 @@ The Product Requirements Specification was defined based in the Project's Featur
 **Related Features**: Sweepstake; Betting.
 
 * **NF6.1:**  Access control
-  * **Restriction**: To bet, the user must be authenticated.
+  * **Constraints**: To bet, the user must be authenticated.
   * **Category**: Safety
 
 * **NF6.2:**  Betting Type
-  * **Restriction**: The bettor can do his Betting in two ways: by Winner team and/or Scoreboard.
+  * **Constraints**: The bettor can do his Betting in two ways: by Winner team and/or Scoreboard.
   * **Category**: Business.
 
 * **NF6.3:**  Betting Closing
-  * **Restriction**: The user may not be able for Betting after Sweepstake is closed.
+  * **Constraints**: The user may not be able for Betting after Sweepstake is closed.
   * **Category**: Safety.
 
 
@@ -98,11 +98,11 @@ The Product Requirements Specification was defined based in the Project's Featur
 **Related Features**: Championships.
 
 * **NF7.1:**  Access control
-  * **Restriction**: To register Championships, the user must be authenticated.
+  * **Constraints**: To register Championships, the user must be authenticated.
   * **Category**: Safety
 
 * **NF7.2:**  Import Data
-  * **Restriction**: The system must be able to import championship data from the available database.
+  * **Constraints**: The system must be able to import championship data from the available database.
   * **Category**: Implementation
 
 
@@ -111,7 +111,7 @@ The Product Requirements Specification was defined based in the Project's Featur
 **Related Features**: Sweepstakes.
 
 * **NF8.1:**  Result Data
-  * **Restriction**: The result of the Sweepstake will be based in the Betting page after the game is closed.
+  * **Constraints**: The result of the Sweepstake will be based in the Betting page after the game is closed.
   * **Category**: Business.
 
 
@@ -120,12 +120,12 @@ The Product Requirements Specification was defined based in the Project's Featur
 **Related Features**: Ranking; Sweepstakes.
 
 * **NF9.1:**  Ranking Type
-  * **Restriction**: The Ranking can be to specific to Sweepstake and/or General (a set of Sweepstakes).
+  * **Constraints**: The Ranking can be to specific to Sweepstake and/or General (a set of Sweepstakes).
   * **Category**: Business.
 
 
 **F10 - Manage Awards**: The system must manage the Sweepstakes Awards form.
 
 * **NF10.1:**  Awards Type
-  * **Restriction**: The Awards can be Online, made by a financial module manager of the Contribution by sweepstakes player in each game. Or, Offline, when the receipt of the Awards is not done via the system.
+  * **Constraints**: The Awards can be Online, made by a financial module manager of the Contribution by sweepstakes player in each game. Or, Offline, when the receipt of the Awards is not done via the system.
   * **Category**: Business.
